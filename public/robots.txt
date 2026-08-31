@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://digitalfrontier.tech/sitemap.xml
+Sitemap: https://digitalfrontier.pk/sitemap.xml
