@@ -12,29 +12,116 @@ interface Env {
   RESEND_API_KEY: string;
 }
 
+const ALLOWED_ORIGIN = "https://digitalfrontier.pk";
+
+const MAX_LENGTHS = {
+  name: 100,
+  organization: 150,
+  email: 254,
+  phone: 40,
+  projectType: 80,
+  budgetRange: 80,
+  projectDetails: 5000,
+};
+
 export const onRequestPost: PagesFunction<Env> = async (context) => {
   try {
-    const data = (await context.request.json()) as ContactSubmission;
+    // Only accept requests from the production website.
+    const origin = context.request.headers.get("Origin");
 
-    // Basic validation
-    if (
-      !data.name?.trim() ||
-      !data.email?.trim() ||
-      !data.projectDetails?.trim()
-    ) {
+    if (origin && origin !== ALLOWED_ORIGIN) {
       return Response.json(
         {
           success: false,
-          message: "Name, email and project details are required.",
+          message: "Request origin is not allowed.",
+        },
+        { status: 403 }
+      );
+    }
+
+    // Require JSON.
+    const contentType = context.request.headers.get("Content-Type") || "";
+
+    if (!contentType.toLowerCase().includes("application/json")) {
+      return Response.json(
+        {
+          success: false,
+          message: "Invalid request format.",
+        },
+        { status: 415 }
+      );
+    }
+
+    // Reject obviously oversized requests before parsing JSON.
+    const contentLength = context.request.headers.get("Content-Length");
+
+    if (contentLength && Number(contentLength) > 20_000) {
+      return Response.json(
+        {
+          success: false,
+          message: "Request is too large.",
+        },
+        { status: 413 }
+      );
+    }
+
+    const data = (await context.request.json()) as Partial<ContactSubmission>;
+
+    const name = typeof data.name === "string" ? data.name.trim() : "";
+    const organization =
+      typeof data.organization === "string"
+        ? data.organization.trim()
+        : "";
+    const email = typeof data.email === "string" ? data.email.trim() : "";
+    const phone = typeof data.phone === "string" ? data.phone.trim() : "";
+    const projectType =
+      typeof data.projectType === "string"
+        ? data.projectType.trim()
+        : "";
+    const budgetRange =
+      typeof data.budgetRange === "string"
+        ? data.budgetRange.trim()
+        : "";
+    const projectDetails =
+      typeof data.projectDetails === "string"
+        ? data.projectDetails.trim()
+        : "";
+
+    // Required fields.
+    if (!name || !email || !projectDetails) {
+      return Response.json(
+        {
+          success: false,
+          message:
+            "Name, email and project details are required.",
         },
         { status: 400 }
       );
     }
 
-    // Basic email validation
+    // Maximum lengths.
+    if (
+      name.length > MAX_LENGTHS.name ||
+      organization.length > MAX_LENGTHS.organization ||
+      email.length > MAX_LENGTHS.email ||
+      phone.length > MAX_LENGTHS.phone ||
+      projectType.length > MAX_LENGTHS.projectType ||
+      budgetRange.length > MAX_LENGTHS.budgetRange ||
+      projectDetails.length > MAX_LENGTHS.projectDetails
+    ) {
+      return Response.json(
+        {
+          success: false,
+          message: "One or more fields are too long.",
+        },
+        { status: 400 }
+      );
+    }
+
+    // Basic email validation.
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (!emailRegex.test(data.email.trim())) {
+    if (!emailRegex.test(email)) {
       return Response.json(
         {
           success: false,
@@ -44,6 +131,22 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
       );
     }
 
+    // Reject control characters from header-sensitive fields.
+    if (
+      /[\r\n]/.test(email) ||
+      /[\r\n]/.test(name) ||
+      /[\r\n]/.test(subjectSafe(projectType))
+    ) {
+      return Response.json(
+        {
+          success: false,
+          message: "Invalid characters detected.",
+        },
+        { status: 400 }
+      );
+    }
+
+    // Required Cloudflare secret.
     if (!context.env.RESEND_API_KEY) {
       console.error("RESEND_API_KEY is not configured.");
 
@@ -66,34 +169,34 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
 
         <p>
           <strong>Name:</strong>
-          ${escapeHtml(data.name)}
+          ${escapeHtml(name)}
         </p>
 
         <p>
           <strong>Organization:</strong>
-          ${escapeHtml(data.organization || "Not provided")}
+          ${escapeHtml(organization || "Not provided")}
         </p>
 
         <p>
           <strong>Email:</strong>
-          ${escapeHtml(data.email)}
+          ${escapeHtml(email)}
         </p>
 
         <p>
           <strong>Phone:</strong>
-          ${escapeHtml(data.phone || "Not provided")}
+          ${escapeHtml(phone || "Not provided")}
         </p>
 
         <h3>Project Information</h3>
 
         <p>
           <strong>Project Type:</strong>
-          ${escapeHtml(data.projectType)}
+          ${escapeHtml(projectType || "Not provided")}
         </p>
 
         <p>
           <strong>Budget Range:</strong>
-          ${escapeHtml(data.budgetRange || "Not provided")}
+          ${escapeHtml(budgetRange || "Not provided")}
         </p>
 
         <p>
@@ -106,7 +209,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
           border-radius:8px;
           white-space:pre-wrap;
         ">
-          ${escapeHtml(data.projectDetails)}
+          ${escapeHtml(projectDetails)}
         </div>
 
         <hr />
@@ -128,8 +231,8 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         body: JSON.stringify({
           from: "Digital Frontier <contact@digitalfrontier.pk>",
           to: ["sabdal89@gmail.com"],
-          reply_to: data.email,
-          subject: `New Project Inquiry — ${data.projectType}`,
+          reply_to: email,
+          subject: `New Project Inquiry — ${subjectSafe(projectType || "Website")}`,
           html: emailHtml,
         }),
       }
@@ -173,4 +276,8 @@ function escapeHtml(value: string): string {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#039;");
+}
+
+function subjectSafe(value: string): string {
+  return value.replace(/[\r\n]/g, " ").trim();
 }
