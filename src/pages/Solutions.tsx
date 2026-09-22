@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import { PageWrapper } from '../components/layout/PageWrapper';
 import { SEO } from '../components/layout/SEO';
 import { SectionHeader } from '../components/ui/SectionHeader';
@@ -16,7 +16,8 @@ import {
   Layers, 
   Sparkles,
   Activity,
-  Code2
+  Code2,
+  Shield
 } from 'lucide-react';
 import { ProjectStatus } from '../types';
 
@@ -24,6 +25,8 @@ function getStatusBadgeVariant(status: ProjectStatus): 'cyan' | 'blue' | 'teal' 
   switch (status) {
     case 'Production':
       return 'teal';
+    case 'Coming Soon on Google Play':
+      return 'cyan';
     case 'Active Development':
       return 'cyan';
     case 'Prototype':
@@ -151,15 +154,25 @@ export const Solutions: React.FC = () => {
                     </p>
                   </div>
 
-                  <Button
-                    to="/contact"
-                    variant="secondary"
-                    size="md"
-                    showArrow
-                    className="self-start md:self-auto"
-                  >
-                    Inquire About This Solution
-                  </Button>
+                  <div className="flex flex-wrap items-center gap-3 self-start md:self-auto">
+                    {solution.privacyPolicyUrl && (
+                      <Link
+                        to={solution.privacyPolicyUrl}
+                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-navy-950/80 hover:bg-navy-850 border border-brand-cyan/40 text-brand-cyan hover:text-white text-xs sm:text-sm font-heading font-semibold transition-all shadow-glow-sm"
+                      >
+                        <Shield className="w-4 h-4" />
+                        <span>Privacy Policy</span>
+                      </Link>
+                    )}
+                    <Button
+                      to="/contact"
+                      variant="secondary"
+                      size="md"
+                      showArrow
+                    >
+                      Inquire About This Solution
+                    </Button>
+                  </div>
                 </div>
 
                 {/* Main Content Grid: Mockup + Detailed Architectural Breakdown */}
@@ -170,6 +183,30 @@ export const Solutions: React.FC = () => {
                     <div className="rounded-2xl overflow-hidden border border-slate-800 shadow-xl">
                       <SolutionMockup type={solution.mockupType} />
                     </div>
+
+                    {/* Metadata Box (Platform / Developer / Company) if present */}
+                    {(solution.platform || solution.developer || solution.company) && (
+                      <div className="grid grid-cols-3 gap-2 bg-navy-950/80 p-3.5 rounded-xl border border-slate-800 text-[11px] font-mono">
+                        {solution.platform && (
+                          <div>
+                            <span className="text-slate-400 block text-[10px] uppercase">Platform</span>
+                            <span className="text-brand-cyan font-semibold">{solution.platform}</span>
+                          </div>
+                        )}
+                        {solution.developer && (
+                          <div>
+                            <span className="text-slate-400 block text-[10px] uppercase">Developer</span>
+                            <span className="text-brand-teal font-semibold">{solution.developer}</span>
+                          </div>
+                        )}
+                        {solution.company && (
+                          <div>
+                            <span className="text-slate-400 block text-[10px] uppercase">Company</span>
+                            <span className="text-white font-semibold">{solution.company}</span>
+                          </div>
+                        )}
+                      </div>
+                    )}
 
                     {/* Overview Paragraph */}
                     <div className="bg-navy-950/70 p-4 rounded-xl border border-slate-800">
@@ -259,8 +296,30 @@ export const Solutions: React.FC = () => {
                         {solution.status === 'Prototype' && 'This solution exists as a validated functional prototype demonstrating core workflows and architecture.'}
                         {solution.status === 'Concept' && 'This system architecture and interface specification is in design and concept evaluation.'}
                         {solution.status === 'Production' && 'This platform is deployed in active live production environments.'}
+                        {solution.status === 'Coming Soon on Google Play' && 'This educational game is currently in development and undergoing release preparation. It is Coming Soon on Google Play.'}
                       </p>
                     </div>
+
+                    {/* Privacy Policy Link Card if present */}
+                    {solution.privacyPolicyUrl && (
+                      <div className="bg-navy-950/90 p-4 rounded-xl border border-brand-cyan/30 flex items-center justify-between">
+                        <div>
+                          <div className="text-xs uppercase tracking-wider font-semibold text-brand-cyan font-mono flex items-center gap-1.5">
+                            <Shield className="w-3.5 h-3.5" />
+                            <span>Privacy Documentation</span>
+                          </div>
+                          <p className="text-slate-400 text-xs mt-1">
+                            Review our dedicated mobile application privacy policy and child data protection practices.
+                          </p>
+                        </div>
+                        <Link
+                          to={solution.privacyPolicyUrl}
+                          className="px-3 py-1.5 rounded-lg bg-brand-blue/20 hover:bg-brand-blue/30 border border-brand-cyan/40 text-brand-cyan hover:text-white text-xs font-heading font-semibold transition-all flex-shrink-0"
+                        >
+                          Privacy Policy →
+                        </Link>
+                      </div>
+                    )}
 
                     {/* Future Direction */}
                     <div className="bg-navy-950/60 p-4 rounded-xl border border-slate-800">

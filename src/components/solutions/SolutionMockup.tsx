@@ -6,11 +6,14 @@ import {
   Wrench, 
   Package, 
   Activity, 
-  ShieldCheck
+  ShieldCheck,
+  Gamepad2,
+  Sparkles,
+  Star
 } from 'lucide-react';
 
 interface SolutionMockupProps {
-  type: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory';
+  type: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game';
 }
 
 export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
@@ -258,6 +261,65 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
               <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex items-center justify-between">
                 <span className="text-slate-400">Vendor Records</span>
                 <span className="text-brand-teal font-mono font-bold">Catalog Linked</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+
+    case 'game':
+      return (
+        <div className="w-full bg-[#071322] border border-brand-cyan/40 rounded-xl overflow-hidden shadow-2xl font-sans text-xs">
+          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
+              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
+              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
+              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5">
+                <Gamepad2 className="w-3.5 h-3.5 text-brand-cyan" />
+                Kids Learning Adventure — Android Educational Game
+              </span>
+            </div>
+            <span className="text-[10px] text-brand-cyan bg-cyan-950/60 px-2 py-0.5 rounded border border-cyan-800/60 font-mono">
+              Coming Soon on Google Play
+            </span>
+          </div>
+
+          <div className="p-4 bg-[#040C16] space-y-3">
+            <div className="bg-gradient-to-r from-navy-900/90 to-navy-950 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
+              <div className="flex items-center gap-3">
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-blue/30 via-brand-cyan/20 to-brand-teal/20 border border-brand-cyan/40 flex items-center justify-center text-brand-cyan shadow-inner">
+                  <Gamepad2 className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="font-heading font-bold text-white text-sm flex items-center gap-1.5">
+                    Kids Learning Adventure
+                    <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+                  </div>
+                  <div className="text-[11px] text-slate-400 font-sans">
+                    Educational Game • Android Platform
+                  </div>
+                </div>
+              </div>
+              <div className="flex items-center gap-1 text-amber-400">
+                <Star className="w-3.5 h-3.5 fill-amber-400" />
+                <Star className="w-3.5 h-3.5 fill-amber-400" />
+                <Star className="w-3.5 h-3.5 fill-amber-400" />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2 text-[11px]">
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Platform</span>
+                <span className="text-brand-cyan font-mono font-bold mt-0.5">Android</span>
+              </div>
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Developer</span>
+                <span className="text-brand-teal font-mono font-bold mt-0.5 truncate">Aliyan Games</span>
+              </div>
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Company</span>
+                <span className="text-white font-mono font-bold mt-0.5 truncate">Digital Frontier</span>
               </div>
             </div>
           </div>

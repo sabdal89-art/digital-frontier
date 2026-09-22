@@ -127,4 +127,26 @@ export const servicesData: ServiceItem[] = [
     technologies: ['Docker', 'Linux', 'Node.js', 'PostgreSQL', 'GitHub Actions', 'Nginx'],
     ctaText: 'Scale Your Infrastructure',
   },
+  {
+    id: 'game-development-publishing',
+    title: 'Game Development & Publishing',
+    shortDescription: 'Educational, casual, and mobile game development and publishing for Android and other supported platforms.',
+    fullDescription: 'We architect, develop, and publish engaging, family-friendly mobile and educational games for Android and other supported platforms. From responsive gameplay mechanics and cognitive learning design to compliance with app store family standards, we deliver robust and child-safe digital entertainment.',
+    iconName: 'Gamepad2',
+    benefits: [
+      'Interactive gameplay mechanics designed for education and engagement',
+      'Child-safe architecture adhering to strict privacy and safety guidelines',
+      'Optimized performance across Android smartphones and tablets',
+      'End-to-end publishing preparation, release management, and compliance',
+    ],
+    typicalSolutions: [
+      'Interactive Educational & Learning Games for Children',
+      'Casual & 2D/3D Mobile Games for Android Devices',
+      'Cognitive Skill-Building & Puzzle Applications',
+      'Mobile Publishing Pipeline & Store Asset Management',
+    ],
+    technologies: ['Android', 'Unity / C#', 'TypeScript', '2D/3D Asset Pipelines', 'Google Play Console'],
+    ctaText: 'Discuss Game Development',
+  },
 ];
+

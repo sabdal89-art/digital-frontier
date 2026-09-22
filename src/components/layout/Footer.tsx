@@ -112,6 +112,11 @@ export const Footer: React.FC = () => {
                   Cloud & Deployment
                 </Link>
               </li>
+              <li>
+                <Link to="/services#game-development-publishing" className="text-slate-400 hover:text-brand-cyan transition-colors">
+                  Game Development & Publishing
+                </Link>
+              </li>
             </ul>
           </div>
 

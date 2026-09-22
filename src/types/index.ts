@@ -15,13 +15,15 @@ export type SolutionCategory =
   | 'Network & Security'
   | 'Business Management'
   | 'Automation'
-  | 'Mobile Applications';
+  | 'Mobile Applications'
+  | 'Educational Game';
 
 export type ProjectStatus = 
   | 'Active Development'
   | 'Production'
   | 'Prototype'
-  | 'Concept';
+  | 'Concept'
+  | 'Coming Soon on Google Play';
 
 export interface SolutionItem {
   id: string;
@@ -35,8 +37,12 @@ export interface SolutionItem {
   technologiesUsed: string[];
   plannedTechnologies: string[];
   futureDirection: string;
-  mockupType: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory';
+  mockupType: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game';
   badge?: string;
+  platform?: string;
+  developer?: string;
+  company?: string;
+  privacyPolicyUrl?: string;
 }
 
 export interface ProcessStep {

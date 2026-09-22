@@ -10,6 +10,7 @@ import {
   Zap, 
   Brain, 
   Cloud, 
+  Gamepad2,
   ArrowRight,
   CheckCircle 
 } from 'lucide-react';
@@ -21,6 +22,7 @@ const iconMap: Record<string, React.ElementType> = {
   Zap,
   Brain,
   Cloud,
+  Gamepad2,
 };
 
 export const ServicesSection: React.FC = () => {

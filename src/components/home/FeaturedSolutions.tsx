@@ -12,6 +12,8 @@ function getStatusBadgeVariant(status: ProjectStatus): 'cyan' | 'blue' | 'teal' 
   switch (status) {
     case 'Production':
       return 'teal';
+    case 'Coming Soon on Google Play':
+      return 'cyan';
     case 'Active Development':
       return 'cyan';
     case 'Prototype':
@@ -86,13 +88,23 @@ export const FeaturedSolutions: React.FC = () => {
                   <Layers className="w-3.5 h-3.5 text-brand-blue" />
                   <span>{solution.technologiesUsed.slice(0, 3).join(', ')}</span>
                 </div>
-                <Link
-                  to={`/solutions#${solution.id}`}
-                  className="inline-flex items-center gap-2 text-sm font-heading font-semibold text-brand-cyan group-hover:text-white transition-colors"
-                >
-                  <span>View Architecture</span>
-                  <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
-                </Link>
+                <div className="flex items-center gap-4">
+                  {solution.privacyPolicyUrl && (
+                    <Link
+                      to={solution.privacyPolicyUrl}
+                      className="text-xs font-heading font-medium text-slate-400 hover:text-brand-cyan transition-colors"
+                    >
+                      Privacy Policy
+                    </Link>
+                  )}
+                  <Link
+                    to={`/solutions#${solution.id}`}
+                    className="inline-flex items-center gap-2 text-sm font-heading font-semibold text-brand-cyan group-hover:text-white transition-colors"
+                  >
+                    <span>{solution.mockupType === 'game' ? 'View Details' : 'View Architecture'}</span>
+                    <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
+                  </Link>
+                </div>
               </div>
             </motion.div>
           ))}

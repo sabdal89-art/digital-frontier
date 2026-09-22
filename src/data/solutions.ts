@@ -104,6 +104,30 @@ export const solutionsData: SolutionItem[] = [
     plannedTechnologies: ['Barcode / RFID Scanner Integration', 'Automated Email Expiration Triggers'],
     futureDirection: 'Automated vendor claim workflow routing and barcode scanner hardware support.',
     mockupType: 'inventory'
+  },
+  {
+    id: 'kids-learning-adventure',
+    title: 'Kids Learning Adventure',
+    subtitle: 'Educational Mobile Game',
+    category: 'Educational Game',
+    status: 'Coming Soon on Google Play',
+    badge: 'Educational Game',
+    platform: 'Android',
+    developer: 'Aliyan Games',
+    company: 'Digital Frontier',
+    privacyPolicyUrl: '/privacy',
+    overview: 'An educational children\'s game developed by Aliyan Games and operated by Digital Frontier, designed to foster cognitive development, problem-solving, and foundational learning skills through engaging, interactive play.',
+    challenge: 'Young learners require safe, constructive, and engaging digital environments that stimulate learning without intrusive advertising, third-party tracking, or unnecessary data collection.',
+    currentCapabilities: [
+      'Interactive educational puzzles and cognitive skill-building activities',
+      'Offline-first gameplay with local device progress and settings retention',
+      'Completely advertising-free and tracking-free children\'s experience',
+      'Child-friendly interface optimized for Android touch devices',
+    ],
+    technologiesUsed: ['Android', 'Educational Game Mechanics', 'Local Storage', 'Touch Interface'],
+    plannedTechnologies: ['Expanded Learning Modules', 'Interactive Phonics Activities', 'Multilingual Educational Paths'],
+    futureDirection: 'Continuous evolution of family-friendly educational content, creative interactive challenges, and foundational learning milestones.',
+    mockupType: 'game'
   }
 ];
 
@@ -112,5 +136,6 @@ export const solutionCategories: SolutionCategory[] = [
   'Network & Security',
   'Business Management',
   'Automation',
-  'Mobile Applications'
+  'Mobile Applications',
+  'Educational Game',
 ];

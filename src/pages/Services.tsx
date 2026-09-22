@@ -15,6 +15,7 @@ import {
   Zap, 
   Brain, 
   Cloud, 
+  Gamepad2,
   CheckCircle, 
   Layers, 
   Sparkles
@@ -27,6 +28,7 @@ const iconMap: Record<string, React.ElementType> = {
   Zap,
   Brain,
   Cloud,
+  Gamepad2,
 };
 
 export const Services: React.FC = () => {
