@@ -229,9 +229,10 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: "Digital Frontier <contact@digitalfrontier.pk>",
+          from: "Digital Frontier <info@digitalfrontier.pk>",
           to: ["info@digitalfrontier.pk"],
           reply_to: email,
+          replyTo: email,
           subject: `New Project Inquiry — ${subjectSafe(projectType || "Website")}`,
           html: emailHtml,
         }),
