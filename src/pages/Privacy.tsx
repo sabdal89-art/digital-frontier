@@ -93,7 +93,7 @@ export const Privacy: React.FC = () => {
                 Digital Frontier Website Privacy Policy
               </h2>
               <p className="text-slate-400 text-xs sm:text-sm mt-1">
-                This policy outlines how Digital Frontier collects, uses, and safeguards information provided through our website and project inquiry channels.
+                This policy outlines how Digital Frontier Technologies (SMC-Private) Limited collects, uses, and safeguards information provided through our website and project inquiry channels.
               </p>
             </div>
 
@@ -234,7 +234,7 @@ export const Privacy: React.FC = () => {
                 </div>
                 <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
                   <span className="text-slate-400 block text-[10px] uppercase">Company</span>
-                  <span className="text-white font-semibold text-xs mt-0.5 block">Digital Frontier</span>
+                  <span className="text-white font-semibold text-xs mt-0.5 block leading-tight">Digital Frontier Technologies (SMC-Private) Limited</span>
                 </div>
                 <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
                   <span className="text-slate-400 block text-[10px] uppercase">Contact</span>
@@ -253,7 +253,7 @@ export const Privacy: React.FC = () => {
               {/* Introductory Statement */}
               <div className="space-y-3 text-slate-300 text-sm leading-relaxed border-t border-slate-800/80 pt-5 font-sans">
                 <p>
-                  Aliyan Games, operated by Digital Frontier (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), developed Kids Learning Adventure (&quot;the App&quot;) as an educational children&apos;s game.
+                  Aliyan Games, operated by Digital Frontier Technologies (SMC-Private) Limited (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), developed Kids Learning Adventure (&quot;the App&quot;) as an educational children&apos;s game.
                 </p>
                 <p>
                   We respect the privacy of children, parents, guardians, and all users of the App. This Privacy Policy explains how information is handled when you use Kids Learning Adventure.
@@ -498,7 +498,7 @@ export const Privacy: React.FC = () => {
 
               <div className="bg-navy-950 p-4 sm:p-5 rounded-xl border border-slate-800 space-y-3 font-mono text-xs sm:text-sm">
                 <div className="font-bold text-white text-base">Aliyan Games</div>
-                <div className="text-brand-teal font-semibold">Digital Frontier</div>
+                <div className="text-brand-teal font-semibold">Digital Frontier Technologies (SMC-Private) Limited</div>
                 
                 <div className="pt-2 border-t border-slate-800/80 space-y-2 text-slate-300">
                   <div className="flex items-center gap-2">
@@ -520,7 +520,7 @@ export const Privacy: React.FC = () => {
 
               <div className="pt-4 border-t border-slate-800/80 text-xs text-slate-400 font-mono flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
                 <span>Kids Learning Adventure</span>
-                <span>© 2026 Digital Frontier / Aliyan Games. All rights reserved.</span>
+                <span>© 2026 Digital Frontier Technologies (SMC-Private) Limited / Aliyan Games. All rights reserved.</span>
               </div>
             </div>
           </div>

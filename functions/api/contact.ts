@@ -230,7 +230,7 @@ export const onRequestPost: PagesFunction<Env> = async (context) => {
         },
         body: JSON.stringify({
           from: "Digital Frontier <contact@digitalfrontier.pk>",
-          to: ["sabdal89@gmail.com"],
+          to: ["info@digitalfrontier.pk"],
           reply_to: email,
           subject: `New Project Inquiry — ${subjectSafe(projectType || "Website")}`,
           html: emailHtml,

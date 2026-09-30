@@ -70,7 +70,8 @@ export const SEO: React.FC<SEOProps> = ({
     const organizationSchema: Record<string, unknown> = {
       '@context': 'https://schema.org',
       '@type': 'Organization',
-      name: company.name,
+      name: company.legalName,
+      legalName: company.legalName,
       url: siteUrl,
       description: company.tagline,
     };

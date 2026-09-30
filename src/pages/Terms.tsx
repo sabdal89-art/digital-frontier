@@ -53,7 +53,7 @@ export const Terms: React.FC = () => {
               <h2 className="text-xl font-heading font-bold text-white">2. Intellectual Property</h2>
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">
-              All branding elements, trade names, geometric logo concepts, interface designs, diagrams, and written materials displayed on this website are the intellectual property of Digital Frontier or its licensors. Reproduction, redistribution, or modification of these materials without prior written consent is strictly prohibited.
+              All branding elements, trade names, geometric logo concepts, interface designs, diagrams, and written materials displayed on this website are the intellectual property of Digital Frontier Technologies (SMC-Private) Limited or its licensors. Reproduction, redistribution, or modification of these materials without prior written consent is strictly prohibited.
             </p>
           </div>
 
@@ -82,7 +82,7 @@ export const Terms: React.FC = () => {
               <h2 className="text-xl font-heading font-bold text-white">4. Limitation of Liability</h2>
             </div>
             <p className="text-slate-300 text-sm leading-relaxed">
-              This website and all informational content are provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied. Digital Frontier shall not be liable for any indirect, incidental, or consequential damages resulting from your access to or use of this website.
+              This website and all informational content are provided on an "as is" and "as available" basis without warranties of any kind, whether express or implied. Digital Frontier Technologies (SMC-Private) Limited shall not be liable for any indirect, incidental, or consequential damages resulting from your access to or use of this website.
             </p>
           </div>
 
@@ -90,7 +90,7 @@ export const Terms: React.FC = () => {
           <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
             <h2 className="text-xl font-heading font-bold text-white">5. Modifications to Terms</h2>
             <p className="text-slate-300 text-sm leading-relaxed">
-              Digital Frontier reserves the right to modify these terms at any time. Continued use of the website following any updates constitutes acceptance of the modified terms.
+              Digital Frontier Technologies (SMC-Private) Limited reserves the right to modify these terms at any time. Continued use of the website following any updates constitutes acceptance of the modified terms.
             </p>
             <p className="text-slate-500 text-xs">
               Last updated: August 2026

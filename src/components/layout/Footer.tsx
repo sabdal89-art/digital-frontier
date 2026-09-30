@@ -184,7 +184,9 @@ export const Footer: React.FC = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© 2026 Digital Frontier. All rights reserved.</p>
+          <p className="text-center sm:text-left leading-relaxed">
+            © 2026 DIGITAL FRONTIER TECHNOLOGIES (SMC-PRIVATE) LIMITED. All rights reserved.
+          </p>
           <div className="flex items-center gap-6">
             <span className="text-slate-400 font-mono text-[11px]">
               Building the Future, Today.

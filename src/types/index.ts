@@ -67,6 +67,7 @@ export interface CompanySocials {
 
 export interface CompanyConfig {
   name: string;
+  legalName: string;
   tagline: string;
   email: string;
   phone: string;

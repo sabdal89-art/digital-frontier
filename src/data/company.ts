@@ -2,6 +2,7 @@ import { ProcessStep, CoreValue, CompanyConfig } from '../types';
 
 export const company: CompanyConfig = {
   name: 'Digital Frontier',
+  legalName: 'DIGITAL FRONTIER TECHNOLOGIES (SMC-PRIVATE) LIMITED',
   tagline: 'Building the Future, Today.',
   email: '',
   phone: '',
