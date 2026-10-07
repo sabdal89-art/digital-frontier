@@ -14,7 +14,7 @@ export const SEO: React.FC<SEOProps> = ({
   canonicalPath,
 }) => {
   const location = useLocation();
-  const siteUrl = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, '') || 'https://digitalfrontier.tech';
+  const siteUrl = (import.meta.env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, '') || 'https://digitalfrontier.pk';
   
   const currentPath = canonicalPath || location.pathname;
   const fullCanonicalUrl = `${siteUrl}${currentPath === '/' ? '' : currentPath}`;

@@ -11,7 +11,7 @@ Configure the following variables in your hosting environment:
 | Variable | Description | Example |
 | :--- | :--- | :--- |
 | `VITE_CONTACT_API_URL` | Backend endpoint for the contact form | `https://api.yourdomain.com/contact` |
-| `VITE_SITE_URL` | Canonical production website URL | `https://digitalfrontier.tech` |
+| `VITE_SITE_URL` | Canonical production website URL | `https://digitalfrontier.pk` |
 
 ---
 

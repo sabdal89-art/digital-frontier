@@ -33,7 +33,7 @@ cp .env.example .env
 | Variable | Description | Default |
 | :--- | :--- | :--- |
 | `VITE_CONTACT_API_URL` | Backend endpoint for the contact form | `/api/contact` |
-| `VITE_SITE_URL` | Canonical URL for SEO metadata | `https://digitalfrontier.tech` |
+| `VITE_SITE_URL` | Canonical URL for SEO metadata | `https://digitalfrontier.pk` |
 
 ### 3. Start Development Server
 ```bash
