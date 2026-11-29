@@ -23,7 +23,8 @@ export type ProjectStatus =
   | 'Production'
   | 'Prototype'
   | 'Concept'
-  | 'Coming Soon on Google Play';
+  | 'Coming Soon on Google Play'
+  | 'Available on Google Play';
 
 export interface SolutionItem {
   id: string;
@@ -43,6 +44,7 @@ export interface SolutionItem {
   developer?: string;
   company?: string;
   privacyPolicyUrl?: string;
+  playStoreUrl?: string;
 }
 
 export interface ProcessStep {

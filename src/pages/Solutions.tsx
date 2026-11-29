@@ -17,13 +17,15 @@ import {
   Sparkles,
   Activity,
   Code2,
-  Shield
+  Shield,
+  ExternalLink
 } from 'lucide-react';
 import { ProjectStatus } from '../types';
 
 function getStatusBadgeVariant(status: ProjectStatus): 'cyan' | 'blue' | 'teal' | 'slate' {
   switch (status) {
     case 'Production':
+    case 'Available on Google Play':
       return 'teal';
     case 'Coming Soon on Google Play':
       return 'cyan';
@@ -155,6 +157,17 @@ export const Solutions: React.FC = () => {
                   </div>
 
                   <div className="flex flex-wrap items-center gap-3 self-start md:self-auto">
+                    {solution.playStoreUrl && (
+                      <a
+                        href={solution.playStoreUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-blue to-brand-cyan hover:opacity-95 text-white text-xs sm:text-sm font-heading font-semibold transition-all shadow-glow-sm"
+                      >
+                        <span>Get it on Google Play</span>
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    )}
                     {solution.privacyPolicyUrl && (
                       <Link
                         to={solution.privacyPolicyUrl}
@@ -296,8 +309,20 @@ export const Solutions: React.FC = () => {
                         {solution.status === 'Prototype' && 'This solution exists as a validated functional prototype demonstrating core workflows and architecture.'}
                         {solution.status === 'Concept' && 'This system architecture and interface specification is in design and concept evaluation.'}
                         {solution.status === 'Production' && 'This platform is deployed in active live production environments.'}
+                        {solution.status === 'Available on Google Play' && 'This educational game is live and available to download on the Google Play Store.'}
                         {solution.status === 'Coming Soon on Google Play' && 'This educational game is currently in development and undergoing release preparation. It is Coming Soon on Google Play.'}
                       </p>
+                      {solution.playStoreUrl && (
+                        <a
+                          href={solution.playStoreUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="mt-3 inline-flex items-center gap-1.5 text-xs font-heading font-semibold text-brand-cyan hover:text-white transition-colors"
+                        >
+                          <span>Download on Google Play</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      )}
                     </div>
 
                     {/* Privacy Policy Link Card if present */}

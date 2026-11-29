@@ -5,12 +5,13 @@ import { SolutionMockup } from '../solutions/SolutionMockup';
 import { Badge } from '../ui/Badge';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Layers, Activity } from 'lucide-react';
+import { ArrowRight, Layers, Activity, ExternalLink } from 'lucide-react';
 import { ProjectStatus } from '../../types';
 
 function getStatusBadgeVariant(status: ProjectStatus): 'cyan' | 'blue' | 'teal' | 'slate' {
   switch (status) {
     case 'Production':
+    case 'Available on Google Play':
       return 'teal';
     case 'Coming Soon on Google Play':
       return 'cyan';
@@ -83,12 +84,23 @@ export const FeaturedSolutions: React.FC = () => {
               </div>
 
               {/* Action Button Link to dedicated Solutions Page */}
-              <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between">
+              <div className="pt-4 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2 text-xs text-slate-400">
                   <Layers className="w-3.5 h-3.5 text-brand-blue" />
                   <span>{solution.technologiesUsed.slice(0, 3).join(', ')}</span>
                 </div>
-                <div className="flex items-center gap-4">
+                <div className="flex flex-wrap items-center gap-3 sm:gap-4">
+                  {solution.playStoreUrl && (
+                    <a
+                      href={solution.playStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-gradient-to-r from-brand-blue to-brand-cyan text-white text-xs font-heading font-semibold hover:opacity-95 transition-opacity shadow-glow-sm"
+                    >
+                      <span>Google Play</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  )}
                   {solution.privacyPolicyUrl && (
                     <Link
                       to={solution.privacyPolicyUrl}

@@ -280,8 +280,8 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
                 Kids Learning Adventure — Android Educational Game
               </span>
             </div>
-            <span className="text-[10px] text-brand-cyan bg-cyan-950/60 px-2 py-0.5 rounded border border-cyan-800/60 font-mono">
-              Coming Soon on Google Play
+            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono">
+              Available on Google Play
             </span>
           </div>
 
