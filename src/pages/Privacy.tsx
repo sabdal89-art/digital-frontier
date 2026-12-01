@@ -36,7 +36,7 @@ export const Privacy: React.FC = () => {
     <PageWrapper>
       <SEO 
         title="Privacy Policy | Digital Frontier"
-        description="Review the Digital Frontier website privacy policy and the Kids Learning Adventure mobile application privacy policy."
+        description="Review the Digital Frontier website privacy policy, Kids Learning Adventure privacy policy, and DF Stealth VPN privacy policy."
       />
 
       {/* Header */}
@@ -72,6 +72,13 @@ export const Privacy: React.FC = () => {
             >
               <Gamepad2 className="w-3.5 h-3.5 text-brand-cyan" />
               <span>Kids Learning Adventure App Policy</span>
+            </a>
+            <a
+              href="#df-stealth-vpn"
+              className="px-4 py-2 rounded-full bg-brand-teal/15 hover:bg-brand-teal/25 border border-brand-teal/40 text-xs sm:text-sm font-medium text-brand-teal hover:text-white transition-all shadow-glow-sm flex items-center gap-2"
+            >
+              <Lock className="w-3.5 h-3.5 text-brand-teal" />
+              <span>DF Stealth VPN App Policy</span>
             </a>
           </div>
         </div>
@@ -521,6 +528,244 @@ export const Privacy: React.FC = () => {
               <div className="pt-4 border-t border-slate-800/80 text-xs text-slate-400 font-mono flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
                 <span>Kids Learning Adventure</span>
                 <span>© 2026 Digital Frontier Technologies (SMC-Private) Limited / Aliyan Games. All rights reserved.</span>
+              </div>
+            </div>
+          </div>
+
+          {/* ======================================================= */}
+          {/* SEPARATOR BANNER - DF STEALTH VPN                       */}
+          {/* ======================================================= */}
+          <div className="relative py-6">
+            <div className="absolute inset-0 flex items-center" aria-hidden="true">
+              <div className="w-full border-t-2 border-slate-800/80" />
+            </div>
+            <div className="relative flex justify-center">
+              <span className="bg-[#0B1F3A] px-4 text-xs font-mono font-semibold uppercase tracking-widest text-brand-teal flex items-center gap-2">
+                <Lock className="w-4 h-4 text-brand-teal" />
+                VPN Application Specific Policy
+              </span>
+            </div>
+          </div>
+
+          {/* ======================================================= */}
+          {/* SECTION III: DF STEALTH VPN APP PRIVACY POLICY          */}
+          {/* ======================================================= */}
+          <div id="df-stealth-vpn" className="scroll-mt-28 space-y-10">
+            {/* Header Application Card */}
+            <div className="rounded-3xl bg-gradient-to-br from-navy-900 via-navy-900/95 to-navy-950 border border-brand-teal/40 p-6 sm:p-10 shadow-2xl space-y-6">
+              <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-800/80 pb-6">
+                <div>
+                  <div className="inline-flex items-center mb-2">
+                    <Badge variant="teal" size="sm" icon={<Lock className="w-3.5 h-3.5" />}>
+                      VPN Application Privacy Policy
+                    </Badge>
+                  </div>
+                  <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-extrabold text-white tracking-tight">
+                    DF Stealth VPN: Fast Unblock
+                  </h2>
+                  <p className="text-brand-teal text-sm font-semibold tracking-wide uppercase mt-1 font-mono">
+                    Android VPN Application Privacy Policy
+                  </p>
+                </div>
+
+                <div className="text-xs font-mono bg-navy-950/80 border border-slate-800 rounded-xl p-3 text-slate-300 space-y-1">
+                  <div className="flex items-center gap-1.5 text-brand-teal">
+                    <Calendar className="w-3.5 h-3.5" />
+                    <span>Effective Date: December 2, 2026</span>
+                  </div>
+                  <div className="text-slate-400">Package: pk.digitalfrontier.stealthvpn</div>
+                </div>
+              </div>
+
+              {/* Metadata Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs font-mono">
+                <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
+                  <span className="text-slate-400 block text-[10px] uppercase">Developer</span>
+                  <span className="text-brand-teal font-semibold text-xs mt-0.5 block">Digital Frontier</span>
+                </div>
+                <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
+                  <span className="text-slate-400 block text-[10px] uppercase">Company</span>
+                  <span className="text-white font-semibold text-xs mt-0.5 block leading-tight">Digital Frontier Technologies (SMC-Private) Limited</span>
+                </div>
+                <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
+                  <span className="text-slate-400 block text-[10px] uppercase">Contact</span>
+                  <a href="mailto:info@digitalfrontier.pk" className="text-brand-cyan hover:underline text-xs mt-0.5 block truncate">
+                    info@digitalfrontier.pk
+                  </a>
+                </div>
+                <div className="bg-navy-950/60 p-3 rounded-xl border border-slate-800">
+                  <span className="text-slate-400 block text-[10px] uppercase">Google Play</span>
+                  <a
+                    href="https://play.google.com/store/apps/details?id=pk.digitalfrontier.stealthvpn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-brand-cyan hover:underline text-xs mt-0.5 block truncate"
+                  >
+                    View Play Store Listing
+                  </a>
+                </div>
+              </div>
+
+              {/* Introductory Statement */}
+              <div className="space-y-3 text-slate-300 text-sm leading-relaxed border-t border-slate-800/80 pt-5 font-sans">
+                <p>
+                  Digital Frontier Technologies (SMC-Private) Limited (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) develops and operates DF Stealth VPN: Fast Unblock (&quot;the App&quot;), a consumer Virtual Private Network (VPN) application for Android.
+                </p>
+                <p>
+                  Your privacy is our core priority. This Privacy Policy explains what data DF Stealth VPN does not collect, the minimal technical data required to operate encrypted VPN sessions, and how third-party services such as Google AdMob and Google Play Billing work within the App.
+                </p>
+              </div>
+            </div>
+
+            {/* 1. STRICT NO-LOGS POLICY */}
+            <div className="rounded-2xl bg-navy-900/80 border border-brand-teal/30 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-teal">
+                <Shield className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">1. STRICT NO-LOGS POLICY</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                DF Stealth VPN requires no account registration, email address, phone number, or password. We strictly do not log, monitor, inspect, store, or sell:
+              </p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm text-slate-300">
+                <li className="flex items-center gap-2 bg-navy-950/60 p-2.5 rounded-lg border border-slate-800">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal flex-shrink-0" />
+                  <span>Browsing history or visited websites</span>
+                </li>
+                <li className="flex items-center gap-2 bg-navy-950/60 p-2.5 rounded-lg border border-slate-800">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal flex-shrink-0" />
+                  <span>DNS queries or traffic destinations</span>
+                </li>
+                <li className="flex items-center gap-2 bg-navy-950/60 p-2.5 rounded-lg border border-slate-800">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal flex-shrink-0" />
+                  <span>Network packet payloads or communications</span>
+                </li>
+                <li className="flex items-center gap-2 bg-navy-950/60 p-2.5 rounded-lg border border-slate-800">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal flex-shrink-0" />
+                  <span>Personal identity, contacts, camera, or location</span>
+                </li>
+              </ul>
+            </div>
+
+            {/* 2. ANDROID VPNSERVICE & ENCRYPTION */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <Lock className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">2. ANDROID VPNSERVICE &amp; ENCRYPTION</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                The App uses Android&apos;s built-in <code className="text-brand-cyan font-mono text-xs">android.net.VpnService</code> API solely to establish an end-to-end encrypted WireGuard (<code className="text-brand-teal font-mono text-xs">ChaCha20-Poly1305</code>) tunnel between your Android device and our remote VPN server.
+              </p>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Before starting a VPN session, DF Stealth VPN displays an in-app privacy disclosure and requests your explicit system permission. While connected, Android displays a persistent foreground notification so you always know the tunnel is active and can disconnect with one tap at any time.
+              </p>
+            </div>
+
+            {/* 3. MINIMAL TECHNICAL DATA PROCESSED */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <FileText className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">3. MINIMAL TECHNICAL DATA PROCESSED</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                To establish active WireGuard tunnels, manage free session durations, and prevent server abuse, the App processes only ephemeral, anonymous technical identifiers:
+              </p>
+              <ul className="space-y-2 text-xs sm:text-sm text-slate-300">
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
+                  <span><strong>Anonymous Device Identifier &amp; WireGuard Public Key:</strong> Used strictly for app functionality, session provisioning, and fraud prevention.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
+                  <span><strong>Local Preferences:</strong> App settings such as split-tunneling selections and Kill Switch preferences are stored locally on your device.</span>
+                </li>
+              </ul>
+              <p className="text-slate-400 text-xs leading-relaxed">
+                All ephemeral session tokens and peer assignments automatically expire and are cleared after session termination.
+              </p>
+            </div>
+
+            {/* 4. ADVERTISING (GOOGLE ADMOB) */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <h3 className="text-xl font-heading font-bold text-white">4. ADVERTISING (GOOGLE ADMOB)</h3>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                DF Stealth VPN offers a free, ad-supported mode powered by Google AdMob rewarded video ads (allowing users to unlock or extend encrypted VPN sessions) as well as an optional ad-free VIP subscription.
+              </p>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                When using the free ad-supported mode, Google AdMob may collect and process device or advertising identifiers in transit to deliver ads and prevent ad fraud in accordance with Google&apos;s Privacy Policy. We never share VPN traffic or browsing activity with advertising networks.
+              </p>
+            </div>
+
+            {/* 5. SUBSCRIPTIONS & BILLING */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <h3 className="text-xl font-heading font-bold text-white">5. SUBSCRIPTIONS &amp; PAYMENTS</h3>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Optional VIP subscriptions (weekly, monthly, or yearly) are processed exclusively through Google Play Billing. Digital Frontier does not receive, process, or store your credit card, debit card, or banking information.
+              </p>
+            </div>
+
+            {/* 6. DATA SECURITY, RETENTION & DELETION */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-teal">
+                <Lock className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">6. DATA SECURITY, RETENTION &amp; DELETION</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                All data transmitted between the App and our VPN infrastructure is encrypted in transit using modern cryptographic protocols (HTTPS/TLS for API signaling and ChaCha20-Poly1305 for WireGuard tunnels).
+              </p>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Because DF Stealth VPN does not create user accounts or maintain personal data profiles, ephemeral session tokens auto-delete upon expiry. You may remove all locally stored settings at any time by clearing the App&apos;s data in Android settings or uninstalling the App.
+              </p>
+            </div>
+
+            {/* 7. CHILDREN'S PRIVACY & POLICY UPDATES */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <AlertCircle className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">7. CHILDREN&apos;S PRIVACY &amp; POLICY UPDATES</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                DF Stealth VPN is a general-audience utility application and is not directed to children under the age of 13. We do not knowingly collect personal information from children.
+              </p>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                We may update this Privacy Policy as the App evolves or to reflect updated Google Play or legal requirements. Material updates will be reflected by updating the effective date above.
+              </p>
+            </div>
+
+            {/* 8. CONTACT US */}
+            <div className="rounded-2xl bg-gradient-to-br from-navy-900/90 to-navy-950 border border-brand-teal/40 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-teal">
+                <Building2 className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">8. CONTACT US</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                For privacy questions, support, or data inquiries regarding DF Stealth VPN: Fast Unblock, please contact:
+              </p>
+
+              <div className="bg-navy-950 p-4 sm:p-5 rounded-xl border border-slate-800 space-y-3 font-mono text-xs sm:text-sm">
+                <div className="font-bold text-white text-base">DF Stealth VPN</div>
+                <div className="text-brand-teal font-semibold">Digital Frontier Technologies (SMC-Private) Limited</div>
+
+                <div className="pt-2 border-t border-slate-800/80 space-y-2 text-slate-300">
+                  <div className="flex items-center gap-2">
+                    <Mail className="w-4 h-4 text-brand-cyan flex-shrink-0" />
+                    <span>Email:</span>
+                    <a href="mailto:info@digitalfrontier.pk" className="text-brand-cyan hover:underline break-all">
+                      info@digitalfrontier.pk
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Globe className="w-4 h-4 text-brand-cyan flex-shrink-0" />
+                    <span>Website:</span>
+                    <a href="https://digitalfrontier.pk/" target="_blank" rel="noopener noreferrer" className="text-brand-cyan hover:underline">
+                      https://digitalfrontier.pk/
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div className="pt-4 border-t border-slate-800/80 text-xs text-slate-400 font-mono flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+                <span>DF Stealth VPN: Fast Unblock</span>
+                <span>© 2026 Digital Frontier Technologies (SMC-Private) Limited. All rights reserved.</span>
               </div>
             </div>
           </div>
