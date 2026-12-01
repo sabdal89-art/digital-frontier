@@ -113,7 +113,7 @@ export const FeaturedSolutions: React.FC = () => {
                     to={`/solutions#${solution.id}`}
                     className="inline-flex items-center gap-2 text-sm font-heading font-semibold text-brand-cyan group-hover:text-white transition-colors"
                   >
-                    <span>{solution.mockupType === 'game' ? 'View Details' : 'View Architecture'}</span>
+                    <span>{solution.mockupType === 'game' || solution.mockupType === 'vpn' ? 'View Details' : 'View Architecture'}</span>
                     <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
                   </Link>
                 </div>

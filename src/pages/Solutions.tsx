@@ -309,7 +309,7 @@ export const Solutions: React.FC = () => {
                         {solution.status === 'Prototype' && 'This solution exists as a validated functional prototype demonstrating core workflows and architecture.'}
                         {solution.status === 'Concept' && 'This system architecture and interface specification is in design and concept evaluation.'}
                         {solution.status === 'Production' && 'This platform is deployed in active live production environments.'}
-                        {solution.status === 'Available on Google Play' && 'This educational game is live and available to download on the Google Play Store.'}
+                        {solution.status === 'Available on Google Play' && 'This Android application is live and available to download on the Google Play Store.'}
                         {solution.status === 'Coming Soon on Google Play' && 'This educational game is currently in development and undergoing release preparation. It is Coming Soon on Google Play.'}
                       </p>
                       {solution.playStoreUrl && (

@@ -129,6 +129,32 @@ export const solutionsData: SolutionItem[] = [
     plannedTechnologies: ['Expanded Learning Modules', 'Interactive Phonics Activities', 'Multilingual Educational Paths'],
     futureDirection: 'Continuous evolution of family-friendly educational content, creative interactive challenges, and foundational learning milestones.',
     mockupType: 'game'
+  },
+  {
+    id: 'df-stealth-vpn',
+    title: 'DF Stealth VPN',
+    subtitle: 'Fast Unblock & Encrypted WireGuard VPN',
+    category: 'Mobile Applications',
+    status: 'Available on Google Play',
+    badge: 'Live on Google Play',
+    platform: 'Android',
+    developer: 'Digital Frontier',
+    company: 'Digital Frontier',
+    privacyPolicyUrl: '/privacy',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=pk.digitalfrontier.stealthvpn',
+    overview: 'A lightweight, high-speed Android VPN powered by next-generation obfuscated WireGuard (ChaCha20-Poly1305) technology. Engineered for instant 1-tap encrypted access on restricted networks with strict no-logs privacy.',
+    challenge: 'Users on restricted mobile data, campus Wi-Fi, or work networks frequently encounter blocked websites, throttled apps, and disrupted voice or video calls where standard VPN protocols fail or drain battery.',
+    currentCapabilities: [
+      'Obfuscated WireGuard (ChaCha20-Poly1305) tunnel designed to bypass restrictive DPI firewalls',
+      '1-tap instant connection with no registration, email, or password required',
+      'Per-app split-tunneling to route selected apps via VPN while keeping local apps direct',
+      'Built-in Kill Switch (Auto-Freeze) protection to prevent accidental IP leaks on signal drops',
+      'Strict no-logs privacy with free ad-supported sessions and VIP uncapped 1 Gbps access',
+    ],
+    technologiesUsed: ['Kotlin', 'Jetpack Compose', 'WireGuard SDK', 'Android VpnService', 'ChaCha20-Poly1305'],
+    plannedTechnologies: ['Multi-Region 1 Gbps Nodes', 'Automated Lowest-Latency Routing', 'Cross-Platform Clients'],
+    futureDirection: 'Expanding global high-speed server regions, smart latency-based routing, and next-generation stealth protocol resilience.',
+    mockupType: 'vpn'
   }
 ];
 
