@@ -35,10 +35,10 @@ export const FeaturedSolutions: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeader
-          badge="Platforms & Systems"
-          title="Solutions Engineered for"
-          titleGradient="Real Operations"
-          subtitle="Explore our custom system prototypes and active development platforms engineered to solve practical organizational challenges."
+          badge="Google Play Apps"
+          title="Published Apps on"
+          titleGradient="Google Play"
+          subtitle="Explore our published Android applications available on Google Play, engineered for security, privacy, and everyday utility."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -50,7 +50,7 @@ export const FeaturedSolutions: React.FC = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.45, delay: index * 0.1 }}
               className={`rounded-2xl bg-navy-900/90 border border-slate-800 hover:border-brand-cyan/40 p-6 lg:p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-card-hover group ${
-                index === 0 ? 'lg:col-span-2' : ''
+                solutionsData.length % 2 === 1 && index === 0 ? 'lg:col-span-2' : ''
               }`}
             >
               <div>

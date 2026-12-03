@@ -1,6 +1,6 @@
 import { SolutionItem, SolutionCategory } from '../types';
 
-export const solutionsData: SolutionItem[] = [
+export const allSolutionsData: SolutionItem[] = [
   {
     id: 'yns-sentinel',
     title: 'YNS Sentinel',
@@ -184,11 +184,21 @@ export const solutionsData: SolutionItem[] = [
   }
 ];
 
-export const solutionCategories: SolutionCategory[] = [
-  'Enterprise Systems',
-  'Network & Security',
-  'Business Management',
-  'Automation',
-  'Mobile Applications',
-  'Educational Game',
-];
+export const solutionsData: SolutionItem[] = allSolutionsData.filter(
+  (item) => Boolean(item.playStoreUrl)
+);
+
+const activeCategories = new Set<SolutionCategory>(
+  solutionsData.map((item) => item.category)
+);
+
+export const solutionCategories: SolutionCategory[] = (
+  [
+    'Enterprise Systems',
+    'Network & Security',
+    'Business Management',
+    'Automation',
+    'Mobile Applications',
+    'Educational Game',
+  ] as SolutionCategory[]
+).filter((cat) => activeCategories.has(cat));

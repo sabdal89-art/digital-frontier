@@ -83,7 +83,7 @@ export const Solutions: React.FC = () => {
             </span>
           </h1>
           <p className="mt-6 text-slate-300 text-base sm:text-xl font-sans max-w-3xl mx-auto leading-relaxed">
-            Review our active development platforms, functional prototypes, and architectural concepts designed for practical business operations.
+            Explore our published Android applications available on Google Play, built with a focus on privacy, reliability, and user experience.
           </p>
 
           {/* Category Filter Tabs */}
