@@ -38,7 +38,7 @@ export interface SolutionItem {
   technologiesUsed: string[];
   plannedTechnologies: string[];
   futureDirection: string;
-  mockupType: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game' | 'vpn';
+  mockupType: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game' | 'vpn' | 'arcade';
   badge?: string;
   platform?: string;
   developer?: string;

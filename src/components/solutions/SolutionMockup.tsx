@@ -11,11 +11,12 @@ import {
   Sparkles,
   Star,
   Lock,
-  Zap
+  Zap,
+  Rocket
 } from 'lucide-react';
 
 interface SolutionMockupProps {
-  type: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game' | 'vpn';
+  type: 'network' | 'cctv' | 'visitor' | 'engineering' | 'inventory' | 'game' | 'vpn' | 'arcade';
 }
 
 export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
@@ -272,17 +273,17 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
     case 'game':
       return (
         <div className="w-full bg-[#071322] border border-brand-cyan/40 rounded-xl overflow-hidden shadow-2xl font-sans text-xs">
-          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5">
-                <Gamepad2 className="w-3.5 h-3.5 text-brand-cyan" />
-                Kids Learning Adventure — Android Educational Game
+          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 min-w-0">
+              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80 shrink-0" />
+              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5 truncate">
+                <Gamepad2 className="w-3.5 h-3.5 text-brand-cyan shrink-0" />
+                <span className="truncate">Kids Learning Adventure</span>
               </span>
             </div>
-            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono">
+            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono whitespace-nowrap shrink-0">
               Available on Google Play
             </span>
           </div>
@@ -331,17 +332,17 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
     case 'vpn':
       return (
         <div className="w-full bg-[#071322] border border-brand-teal/40 rounded-xl overflow-hidden shadow-2xl font-sans text-xs">
-          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80" />
-              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80" />
-              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5">
-                <ShieldCheck className="w-3.5 h-3.5 text-brand-teal" />
-                DF Stealth VPN — Fast Unblock
+          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 min-w-0">
+              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80 shrink-0" />
+              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5 truncate">
+                <ShieldCheck className="w-3.5 h-3.5 text-brand-teal shrink-0" />
+                <span className="truncate">DF Stealth VPN — Fast Unblock</span>
               </span>
             </div>
-            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono">
+            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono whitespace-nowrap shrink-0">
               Available on Google Play
             </span>
           </div>
@@ -379,6 +380,63 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
               <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
                 <span className="text-slate-400 text-[10px]">Platform</span>
                 <span className="text-white font-mono font-bold mt-0.5 truncate">Android</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+
+    case 'arcade':
+      return (
+        <div className="w-full bg-[#071322] border border-purple-400/40 rounded-xl overflow-hidden shadow-2xl font-sans text-xs">
+          <div className="bg-navy-900 px-4 py-2.5 border-b border-slate-800 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 min-w-0">
+              <div className="w-2.5 h-2.5 rounded-full bg-rose-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-amber-500/80 shrink-0" />
+              <div className="w-2.5 h-2.5 rounded-full bg-emerald-500/80 shrink-0" />
+              <span className="text-slate-200 font-semibold text-[11px] ml-2 flex items-center gap-1.5 truncate">
+                <Rocket className="w-3.5 h-3.5 text-purple-400 shrink-0" />
+                <span className="truncate">Star Vanguard — Neon Space Shooter</span>
+              </span>
+            </div>
+            <span className="text-[10px] text-brand-cyan bg-cyan-950/60 px-2 py-0.5 rounded border border-cyan-800/60 font-mono whitespace-nowrap shrink-0">
+              Coming Soon
+            </span>
+          </div>
+
+          <div className="p-4 bg-[#040C16] space-y-3">
+            <div className="bg-gradient-to-r from-purple-950/50 via-navy-900/90 to-navy-950 p-3.5 rounded-xl border border-purple-500/30 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3 min-w-0">
+                <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-purple-500/30 via-brand-blue/20 to-brand-cyan/20 border border-purple-400/40 flex items-center justify-center text-purple-300 shadow-inner shrink-0">
+                  <Rocket className="w-6 h-6" />
+                </div>
+                <div className="min-w-0">
+                  <div className="font-heading font-bold text-white text-sm flex items-center gap-1.5">
+                    <span>Star Vanguard</span>
+                    <Sparkles className="w-3.5 h-3.5 text-purple-400 shrink-0" />
+                  </div>
+                  <div className="text-[11px] text-slate-400 font-sans truncate">
+                    3 Starfighters • Boss Rush • Hyper 1.5x
+                  </div>
+                </div>
+              </div>
+              <span className="px-2 py-1 rounded bg-purple-500/20 border border-purple-400/40 text-purple-300 text-[10px] font-mono font-semibold whitespace-nowrap shrink-0">
+                Arcade
+              </span>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2 text-[11px]">
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Platform</span>
+                <span className="text-purple-300 font-mono font-bold mt-0.5">Android</span>
+              </div>
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Developer</span>
+                <span className="text-brand-teal font-mono font-bold mt-0.5 truncate">Aliyan Games</span>
+              </div>
+              <div className="bg-navy-950 p-2.5 rounded border border-slate-800 flex flex-col justify-center">
+                <span className="text-slate-400 text-[10px]">Company</span>
+                <span className="text-white font-mono font-bold mt-0.5 truncate">Digital Frontier</span>
               </div>
             </div>
           </div>

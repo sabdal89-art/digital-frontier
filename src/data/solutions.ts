@@ -180,7 +180,7 @@ export const allSolutionsData: SolutionItem[] = [
     technologiesUsed: ['Flutter', 'Dart', 'CustomPainter Canvas', 'Procedural WAV SFX', 'Google AdMob'],
     plannedTechnologies: ['Global Leaderboards', 'Additional Ship Hangar Skins', 'Seasonal Boss Events'],
     futureDirection: 'Expanding with new boss arenas, competitive seasonal leaderboards, and unlockable starfighter upgrades.',
-    mockupType: 'game'
+    mockupType: 'arcade'
   }
 ];
 
