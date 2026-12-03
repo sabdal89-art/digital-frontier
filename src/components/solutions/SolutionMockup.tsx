@@ -399,8 +399,8 @@ export const SolutionMockup: React.FC<SolutionMockupProps> = ({ type }) => {
                 <span className="truncate">Star Vanguard — Neon Space Shooter</span>
               </span>
             </div>
-            <span className="text-[10px] text-brand-cyan bg-cyan-950/60 px-2 py-0.5 rounded border border-cyan-800/60 font-mono whitespace-nowrap shrink-0">
-              Coming Soon
+            <span className="text-[10px] text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/60 font-mono whitespace-nowrap shrink-0">
+              Available on Google Play
             </span>
           </div>
 

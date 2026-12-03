@@ -161,7 +161,7 @@ export const allSolutionsData: SolutionItem[] = [
     title: 'Star Vanguard',
     subtitle: 'Neon Arcade Space Shooter',
     category: 'Mobile Applications',
-    status: 'Coming Soon on Google Play',
+    status: 'Available on Google Play',
     badge: 'Arcade Game',
     platform: 'Android',
     developer: 'Aliyan Games',
