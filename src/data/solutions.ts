@@ -155,6 +155,32 @@ export const solutionsData: SolutionItem[] = [
     plannedTechnologies: ['Multi-Region 1 Gbps Nodes', 'Automated Lowest-Latency Routing', 'Cross-Platform Clients'],
     futureDirection: 'Expanding global high-speed server regions, smart latency-based routing, and next-generation stealth protocol resilience.',
     mockupType: 'vpn'
+  },
+  {
+    id: 'star-vanguard',
+    title: 'Star Vanguard',
+    subtitle: 'Neon Arcade Space Shooter',
+    category: 'Mobile Applications',
+    status: 'Coming Soon on Google Play',
+    badge: 'Arcade Game',
+    platform: 'Android',
+    developer: 'Aliyan Games',
+    company: 'Digital Frontier',
+    privacyPolicyUrl: '/privacy#star-vanguard',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=pk.digitalfrontier.starvanguard',
+    overview: 'A fast-paced neon arcade space shooter developed by Aliyan Games and published by Digital Frontier, built for smooth one-finger mobile combat with 3 unique starfighters, Dreadnought boss battles, power-ups, and synthesized retro arcade SFX.',
+    challenge: 'Mobile arcade shooters often overwhelm players with cluttered controls or intrusive mid-gameplay ads that ruin flow and precision dodging.',
+    currentCapabilities: [
+      '3 playable starfighters (Vanguard, Phantom with piercing bolts, Titan with heavy triple cannons)',
+      '3 game modes: Classic Arcade (offline-playable), Boss Rush, and high-speed Hyper 1.5x',
+      'Escalating enemy waves including homing Kamikazes, crystal Splitters, Tanks, and Dreadnought Bosses',
+      'Power-up supply drops: Spread Shot, Rapid Fire, Energy Shields, rare Extra Lives, and Nova Bombs',
+      'Player-friendly ad experience (menu-only banners, capped interstitials, and optional 1x Rewarded Revive)',
+    ],
+    technologiesUsed: ['Flutter', 'Dart', 'CustomPainter Canvas', 'Procedural WAV SFX', 'Google AdMob'],
+    plannedTechnologies: ['Global Leaderboards', 'Additional Ship Hangar Skins', 'Seasonal Boss Events'],
+    futureDirection: 'Expanding with new boss arenas, competitive seasonal leaderboards, and unlockable starfighter upgrades.',
+    mockupType: 'game'
   }
 ];
 

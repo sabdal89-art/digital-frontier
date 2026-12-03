@@ -36,7 +36,7 @@ export const Privacy: React.FC = () => {
     <PageWrapper>
       <SEO 
         title="Privacy Policy | Digital Frontier"
-        description="Review the Digital Frontier website privacy policy, Kids Learning Adventure privacy policy, and DF Stealth VPN privacy policy."
+        description="Review the Digital Frontier website privacy policy, Kids Learning Adventure privacy policy, DF Stealth VPN privacy policy, and Star Vanguard privacy policy."
       />
 
       {/* Header */}
@@ -79,6 +79,13 @@ export const Privacy: React.FC = () => {
             >
               <Lock className="w-3.5 h-3.5 text-brand-teal" />
               <span>DF Stealth VPN App Policy</span>
+            </a>
+            <a
+              href="#star-vanguard"
+              className="px-4 py-2 rounded-full bg-brand-blue/20 hover:bg-brand-blue/30 border border-brand-cyan/40 text-xs sm:text-sm font-medium text-brand-cyan hover:text-white transition-all shadow-glow-sm flex items-center gap-2"
+            >
+              <Gamepad2 className="w-3.5 h-3.5 text-brand-cyan" />
+              <span>Star Vanguard Game Policy</span>
             </a>
           </div>
         </div>
@@ -765,6 +772,124 @@ export const Privacy: React.FC = () => {
 
               <div className="pt-4 border-t border-slate-800/80 text-xs text-slate-400 font-mono flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
                 <span>DF Stealth VPN: Fast Unblock</span>
+                <span>© 2026 Digital Frontier Technologies (SMC-Private) Limited. All rights reserved.</span>
+              </div>
+            </div>
+          </div>
+
+          {/* ======================================================= */}
+          {/* SECTION IV: STAR VANGUARD GAME PRIVACY POLICY           */}
+          {/* ======================================================= */}
+          <div id="star-vanguard" className="scroll-mt-28 space-y-10 pt-8 border-t border-slate-800/80">
+            <div className="border-b border-slate-800 pb-4">
+              <div className="flex flex-wrap items-center gap-2 mb-2">
+                <Badge variant="cyan" size="sm" icon={<Gamepad2 className="w-3 h-3" />}>
+                  Arcade Mobile Game
+                </Badge>
+                <span className="text-xs font-mono text-slate-400 flex items-center gap-1">
+                  <Calendar className="w-3.5 h-3.5 text-brand-cyan" />
+                  Effective Date: December 4, 2026
+                </span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-heading font-extrabold text-white">
+                Star Vanguard Privacy Policy
+              </h2>
+              <p className="text-slate-400 text-xs sm:text-sm mt-1">
+                Applies to the Star Vanguard Android mobile game (Package ID: <span className="font-mono text-brand-cyan">pk.digitalfrontier.starvanguard</span>), developed by Aliyan Games and published by Digital Frontier Technologies (SMC-Private) Limited.
+              </p>
+            </div>
+
+            {/* 1. Overview & No Account Collection */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <UserCheck className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">1. INFORMATION WE DO NOT COLLECT</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Star Vanguard does not require user registration, login credentials, or personal profiles. We do not directly collect your name, email address, phone number, contacts, photos, or precise GPS location.
+              </p>
+            </div>
+
+            {/* 2. Local Storage */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-teal">
+                <FileText className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">2. LOCAL GAME PROGRESS &amp; PREFERENCES</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                High scores, highest wave reached, selected starfighter, game mode, and audio mute preferences are stored locally on your device using Android SharedPreferences. This data remains on your device and can be removed at any time by clearing the app&apos;s storage or uninstalling the game.
+              </p>
+            </div>
+
+            {/* 3. Advertising (Google AdMob) */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <Shield className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">3. ADVERTISING &amp; GOOGLE ADMOB</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Star Vanguard is free to play and displays banner, frequency-capped interstitial, and optional rewarded video advertisements served by <strong>Google AdMob</strong>. Google AdMob and its certified ad partners may automatically collect and share certain technical data, including:
+              </p>
+              <ul className="space-y-2 text-xs sm:text-sm text-slate-300">
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
+                  <span>Device or other identifiers (such as the Android Advertising ID) for ad delivery, frequency capping, and fraud prevention.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
+                  <span>App interaction metrics (ad impressions and clicks) and basic diagnostic/crash telemetry required by the Google Mobile Ads SDK.</span>
+                </li>
+              </ul>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                All network traffic used by the Google Mobile Ads SDK is encrypted in transit via HTTPS/TLS. You may reset or opt out of personalized ads at any time in your Android device settings under <strong>Settings &rarr; Google &rarr; Ads</strong>. Learn more at{' '}
+                <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-brand-cyan hover:underline">
+                  Google Privacy &amp; Terms
+                </a>.
+              </p>
+            </div>
+
+            {/* 4. Children's Privacy & Updates */}
+            <div className="rounded-2xl bg-navy-900/80 border border-slate-800 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <AlertCircle className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">4. CHILDREN&apos;S PRIVACY &amp; POLICY UPDATES</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                Star Vanguard is intended for a general audience aged 13 and over and is not directed to children under 13. We do not knowingly collect personal information from children. We may update this policy from time to time to reflect app updates or Google Play requirements.
+              </p>
+            </div>
+
+            {/* 5. Contact Us */}
+            <div className="rounded-2xl bg-gradient-to-br from-navy-900/90 to-navy-950 border border-brand-cyan/40 p-6 sm:p-8 space-y-4">
+              <div className="flex items-center gap-3 text-brand-cyan">
+                <Building2 className="w-5 h-5" />
+                <h3 className="text-xl font-heading font-bold text-white">5. CONTACT US</h3>
+              </div>
+              <p className="text-slate-300 text-sm leading-relaxed">
+                For privacy questions or support inquiries regarding Star Vanguard, please contact:
+              </p>
+              <div className="bg-navy-950 p-4 sm:p-5 rounded-xl border border-slate-800 space-y-3 font-mono text-xs sm:text-sm">
+                <div className="font-bold text-white text-base">Star Vanguard — Aliyan Games</div>
+                <div className="text-brand-cyan font-semibold">Digital Frontier Technologies (SMC-Private) Limited</div>
+                <div className="pt-2 border-t border-slate-800/80 space-y-2 text-slate-300">
+                  <div className="flex items-center gap-2">
+                    <Mail className="w-4 h-4 text-brand-cyan flex-shrink-0" />
+                    <span>Email:</span>
+                    <a href="mailto:info@digitalfrontier.pk" className="text-brand-cyan hover:underline break-all">
+                      info@digitalfrontier.pk
+                    </a>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Globe className="w-4 h-4 text-brand-cyan flex-shrink-0" />
+                    <span>Website:</span>
+                    <a href="https://digitalfrontier.pk/" target="_blank" rel="noopener noreferrer" className="text-brand-cyan hover:underline">
+                      https://digitalfrontier.pk/
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div className="pt-4 border-t border-slate-800/80 text-xs text-slate-400 font-mono flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+                <span>Star Vanguard (pk.digitalfrontier.starvanguard)</span>
                 <span>© 2026 Digital Frontier Technologies (SMC-Private) Limited. All rights reserved.</span>
               </div>
             </div>
