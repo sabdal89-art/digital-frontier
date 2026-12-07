@@ -679,7 +679,7 @@ export const Privacy: React.FC = () => {
               <ul className="space-y-2 text-xs sm:text-sm text-slate-300">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
-                  <span><strong>Anonymous Device Identifier &amp; WireGuard Public Key:</strong> Used strictly for app functionality, session provisioning, and fraud prevention.</span>
+                  <span><strong>Anonymous Device Identifier &amp; WireGuard Public Key:</strong> Used strictly for app functionality, session provisioning, referral reward verification, and duplicate/fraud prevention.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-brand-teal mt-0.5 flex-shrink-0" />
