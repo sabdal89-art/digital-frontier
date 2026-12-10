@@ -1,8 +1,8 @@
 google.com, pub-2891620076812370, DIRECT, f08c47fec0942fa0
 
 # Adagio
-adagio.io, 2321, DIRECT
-adagio.io, 2321-OB, RESELLER
+adagio.io, 2336, DIRECT
+adagio.io, 2336-OB, RESELLER
 
 # Adagio - Magnite
 rubiconproject.com, 19116, RESELLER, 0bfd66d529a55807
