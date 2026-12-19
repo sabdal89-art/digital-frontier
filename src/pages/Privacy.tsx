@@ -828,7 +828,7 @@ export const Privacy: React.FC = () => {
                 <h3 className="text-xl font-heading font-bold text-white">3. ADVERTISING &amp; GOOGLE ADMOB</h3>
               </div>
               <p className="text-slate-300 text-sm leading-relaxed">
-                Star Vanguard is free to play and displays banner, frequency-capped interstitial, and optional rewarded video advertisements served by <strong>Google AdMob</strong>. Google AdMob and its certified ad partners may automatically collect and share certain technical data, including:
+                Star Vanguard is free to play and displays banner, frequency-capped interstitial, and optional rewarded video advertisements served by <strong>Google AdMob</strong> and its certified Open Bidding / mediation partners (including <strong>Meta Audience Network, AppLovin, Mintegral, Pangle, Adagio, Bidease, Index Exchange, Magnite DV+, and Smaato</strong>). Where required by law (such as in the EU/UK), consent is requested via the Google User Messaging Platform (UMP) before serving ads. These ad partners may automatically collect and share certain technical data, including:
               </p>
               <ul className="space-y-2 text-xs sm:text-sm text-slate-300">
                 <li className="flex items-start gap-2">
