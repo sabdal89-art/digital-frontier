@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
 import { ScrollToTop } from './components/layout/ScrollToTop';
+import { RouteSeo } from './components/layout/RouteSeo';
 
 import { Home } from './pages/Home';
 import { Services } from './pages/Services';
@@ -15,6 +16,7 @@ import { Terms } from './pages/Terms';
 export const App: React.FC = () => {
   return (
     <Router>
+      <RouteSeo />
       <ScrollToTop />
       <div className="flex flex-col min-h-screen bg-navy-950 text-white selection:bg-brand-cyan/25 selection:text-white">
         <Navbar />
